@@ -1,0 +1,53 @@
+====================================================================
+GEEKLOV — MÚSICA, CINEMA & CONEXÕES
+História do Site e Paleta de Cores
+====================================================================
+
+1. HISTÓRIA DO SITE (NARRATIVA PRINCIPAL E INTERATIVA)
+--------------------------------------------------------------------
+No coração digital da GEEKLOV, onde cada batida musical encontra uma
+grande tela de cinema, nasceu um espaço feito para conectar pessoas
+pela alma da cultura pop. 
+
+A história começa no momento em que o usuário aperta o "Play":
+- Primeiro, sintoniza sua frequência musical (do Indie Rock ao Pop,
+  do Hip Hop à Eletrônica).
+- Em seguida, escolhe o gênero cinematográfico que dá roteiro à sua
+  jornada (Ficção Científica, Ação, Romance, Terror, Animação, entre
+  outros).
+
+Guiado pela energia vibrante que vai do verde neon (#00D632) ao pulso
+magenta (#FF0055), cada perfil cadastrado se transforma em um sinal
+único no universo GEEKLOV — unindo o símbolo do Play, a nota musical
+e o coração para criar conexões reais entre pessoas que vibram na
+mesma sintonia.
+
+Texto Dinâmico Gerado para o Usuário no App:
+"No universo conectado da GEEKLOV, [Nome], aos [Idade] anos, aperta o
+play e sintoniza a frequência de [Músicas]. Sua jornada ganha vida
+como uma grande produção de [Filmes], unindo o brilho do sinal verde
+(#00D632) ao batimento cardíaco do magenta (#FF0055) para encontrar
+pessoas na mesma sintonia."
+
+
+2. PALETA DE CORES OFICIAL (HEXADECIMAL)
+--------------------------------------------------------------------
+As cores que compõem a identidade visual do site são:
+
+- Verde Esmeralda Neon: #00D632
+  (Representa o botão Play, energia e cultura geek)
+
+- Verde Lima Vibrante: #7CE800
+  (Transição vibrante para destaques de cinema)
+
+- Laranja Solar: #FF5E1A
+  (Tom quente de transição e destaque)
+
+- Magenta / Rosa Choque: #FF0055
+  (Representa o coração, paixão, música e conexões)
+
+- Azul Meia-Noite Profundo: #080D1A
+  (Fundo escuro principal do site para destacar os elementos neon)
+
+- Azul Ardósia Escuro (Cards): #0F172A
+  (Cor secundária para os cartões e áreas de formulário)
